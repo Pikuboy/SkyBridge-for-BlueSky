@@ -61,6 +61,7 @@ class MastodonCard {
       embedImagesView: (_) => null,
       embedRecordWithMediaView: (record) => embedViewRecordToCard(record.record),
       embedVideoView: (_) => null,
+      embedGalleryView: (_) => null,
       unknown: (_) => null,
     );
   }
@@ -180,6 +181,7 @@ class MastodonCard {
                 imageHeight = 432;
               }
             },
+            embedGalleryView: (_) {},
             unknown: (_) {},
           );
         }
